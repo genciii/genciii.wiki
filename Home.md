@@ -30,19 +30,3 @@ M.Sc. 2014-2017 Computer Engineer, Kocaeli University
 B.S. 2008-2013 Computer Engineer, Istanbul Commerce University
 I have also pursued, but ultimately did not complete, Ph.D. programs in both Information Systems Engineering and Computer Engineering at Kocaeli University, from 2017 to 2022.
 
-Publication
-Title	Cited By	Year
-A comparison of mobile form controls for different tasks	12	2019
-G Deniz, PO Durdu		
-Computer Standards & Interfaces 61, 97-106		
-Comparison of mobile input methods	4	2016
-G Deniz, PO Durdu		
-International Conference of Design, User Experience, and Usability, 3-13		
-UYMS Araştırma Eğilimleri: Bir Sistematik Eşleme Çalışması.	3	2015
-N Turdaliev, B Bilgin, G Deniz, PO Durdu, D Incebacak, A Mutlu		
-UYMS		
-Mobil form kontrollerinin karşılaştırmalı kullanılabilirlik analizi		2017
-G Deniz		
-Kocaeli Üniversitesi, Fen Bilimleri Enstitüsü		
-BCI-Related Research Focus at HCI International Conference		2016
-The publication list can also be seen on [google scholar](https://scholar.google.com/citations?user=RQY4tAcAAAAJ&hl=en).
