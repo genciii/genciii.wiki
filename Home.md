@@ -22,11 +22,4 @@ BCI-Related Research Focus at HCI International Conference |   | 2016
 
 <p class="typing" style="width: 760px; border-right: 0.15em solid rgb(0, 255, 0); white-space: nowrap; overflow: hidden; animation: 3s steps(30) 0s 1 normal none running typing;">The publication list can also be seen on<span> </span><a href="https://scholar.google.com/citations?user=RQY4tAcAAAAJ&amp;hl=en" style="color: rgb(255, 255, 255); text-decoration: none;">google scholar</a>.</p></section><!--EndFragment-->
 </body>
-</html>About
-I am a lifelong learner and love researching and exploring interdisciplinary subjects. I have a strong ability to think analytically and am a quick learner. I am a creative person and consider myself a visionary. I always strive to do my best and have a tendency towards perfectionism, but I also understand that perfection is unattainable and that true perfection lies in imperfection. This quote by Lucilio Vanini, "the greatest perfection is imperfection," resonates with me.
-
-Education
-M.Sc. 2014-2017 Computer Engineer, Kocaeli University
-B.S. 2008-2013 Computer Engineer, Istanbul Commerce University
-I have also pursued, but ultimately did not complete, Ph.D. programs in both Information Systems Engineering and Computer Engineering at Kocaeli University, from 2017 to 2022.
-
+</html>
